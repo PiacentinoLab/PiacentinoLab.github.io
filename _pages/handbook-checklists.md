@@ -33,11 +33,11 @@ There are many systems to engage with when starting in the lab, including but no
   - [ ] Waste containers (biohazards, sharps)
 - [ ] Register for and/or take all required **Human Resources** training (see onboarding emails from HR) -- these trainings cover important topics including inclusive work environments, harassment policies, research ethics, and beyond
 - [ ] Send Mike a picture and information about yourself (include pronouns and a brief bio) for the [people page](/people/)
-- [ ] Fill out the [Work Style Questionnaire](#work-style-questionnaire) and discuss your answers with Mike
 - [ ] *Optional:*
   - [ ] Get a paper lab notebook from Mike's office
   - [ ] Set up a tool kit for embryo work
   - [ ] Get access to the stationary closet
+  - [ ] Fill out the [Work Style Questionnaire](#work-style-questionnaire) and discuss your answers with Mike
 
 ## Offboarding Checklist {#offboarding-checklist}
 
