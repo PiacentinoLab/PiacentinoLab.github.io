@@ -32,7 +32,7 @@ This lab handbook was inspired by the lab handbooks of many great labs, most not
 
 **Mission Statement**
 
-We in the Piacentino lab aim to empower one another to grow as scientists and as human beings while seeking to understand how the developing embryo constructs our adult form. Specific projects combine chicken embryology with rigorous live imaging, molecular biology, and biochemistry to determine how cellular lipids drive cell migration in development and disease. We foster a community built on curiosity, compassion, inclusivity, and determination.
+We in the Piacentino lab empower one another to grow as scientists while seeking to understand how cells in the developing embryo build our adult organ systems. Specific projects combine embryology and stem cell models with rigorous live imaging, molecular biology, and biochemistry to determine how cellular lipids drive migration. We foster a community built on curiosity, compassion, inclusivity, and determination.
 
 *Why do our work?*
 
