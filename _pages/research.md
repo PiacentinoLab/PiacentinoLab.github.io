@@ -100,7 +100,7 @@ We're pursuing these questions on multiple fronts, from a project on how the lip
 <div class="row align-items-center research-media-row" markdown="1">
 <div class="col-sm-6" markdown="1">
 
-We combine work in the **chick embryo** (*Gallus gallus*), our primary *in vivo* model system, with *in vitro* studies in cancer cell lines and human pluripotent stem cell-derived organoids and neural crest cells. Chick embryos are experimentally accessible and easily manipulated *in ovo*, letting us follow neural crest cells from neurulation through early migration with fine spatial and temporal control.
+We combine work in the **chick embryo** (*Gallus gallus*), our primary *in vivo* model system, with *in vitro* studies in cancer cell lines and human **pluripotent stem cell-derived organoids** and neural crest cells. Chick embryos are experimentally accessible and easily manipulated *in ovo*, letting us follow neural crest cells from neurulation through early migration with fine spatial and temporal control.
 
 To ask these questions, we use a range of approaches:
 
