@@ -16,7 +16,7 @@ There are many systems to engage with when starting in the lab, including but no
   - [ ] Email our department's senior administrator to introduce yourself and request a key to our lab (WBSB 104) -- "cc" Mike on this email
 - [ ] Tap into lab digital resources:
   - [ ] Request invitation to Slack
-  - [ ] Request invitation to the Google Drive Folder (important files, protocols, etc) and familiarize yourself with the "PiacentinoLab_Master_Log" file
+  - [ ] Request invitation to the PiacentinoLabOneDrive Folder, and familiarize yourself with the files and protocols in the "Lab Files" folder
   - [ ] Request invitation to the Google Calendars, including Lab Events, Seminars, Birthdays (add your birthday so we can celebrate you!), and Equipment (e.g. Electroporation Station #1, PCR Block, etc.)
   - [ ] Request access to the Piacentino Lab Server
   - [ ] Make an account in [Benchling](https://benchling.com/) and request access to the Piacentino Lab
