@@ -66,8 +66,6 @@ Please respect your lab mates' privacy -- photos and videos should only be taken
 
 If you're excited to share a fun or candid lab moment, go for it -- just be sure everyone in the photo is on board. When sharing lab life on social media, remember: you're representing both the Piacentino Lab and Johns Hopkins. Share only appropriate, safe, and respectful content, and avoid posting anything that includes unpublished data. If you're unsure, check with a colleague or Mike.
 
-Want to contribute to the lab website? Upload your favorite lab photos to our shared Google Drive folder -- we update the site periodically with images from the team!
-
 ## Equipment {#equipment}
 
 We use a lot of specialized equipment or shared work stations during the execution of experiments. These include embryology stations, microscopes, cryostats, centrifuges, thermocyclers, etc. We use a Google Calendar for each piece of equipment and ask that you sign up in advance by making an event on the appropriate calendar with your name in the title. Be respectful of others and only book the time you'll need to complete your task, and honor that timeline to the best of your ability. If you are running late or finish early, communicate with folks before or after you to help them get the most out of their own experiments.

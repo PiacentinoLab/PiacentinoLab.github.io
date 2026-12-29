@@ -124,7 +124,7 @@ The goal is not simply to report what you have been doing. It is to **make sure 
 
 ### Journal Club and Reading Roundtables
 
-We hold a weekly journal club with the Miao Lab, where we discuss papers in developmental biology. See the "LabMeeting_JournalClub" folder on Google Drive for the schedule and presentation guidelines; everyone should volunteer to present approximately **2-3 papers per year**.
+We hold a weekly journal club with the Miao Lab, where we discuss papers in developmental biology. See the "LabMeeting_JournalClub" folder on OneDrive for the schedule and presentation guidelines; everyone should volunteer to present approximately **2-3 papers per year**.
 
 On some weeks without a formal journal club, we will instead hold a **Reading Roundtable**, where everyone briefly shares something they have been reading or thinking about and explains why it is interesting or relevant to their research.
 

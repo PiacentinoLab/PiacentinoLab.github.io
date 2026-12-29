@@ -22,7 +22,7 @@ There are many systems to engage with when starting in the lab, including but no
   - [ ] Make an account in [Benchling](https://benchling.com/) and request access to the Piacentino Lab
   - [ ] Request invite to the Piacentino Lab LabSuit and get familiar with our inventory/ordering pipeline
   - [ ] Join our lab email listserv
-- [ ] Prepare for group meetings by reviewing (on Google Drive > LabMeeting_JournalClub):
+- [ ] Prepare for group meetings by reviewing (on OneDrive > LabMeeting_JournalClub):
   - [ ] Lab Meeting Agenda and Expectations document
   - [ ] Weekly Research Question Guidelines
 - [ ] Register for and/or take all required **Health and Safety** trainings (see [Laboratory Conduct and Biosafety](/resources/handbook/biosafety/))
